@@ -1,0 +1,8 @@
+{
+  "name": "LUXONN — Luxury Land & Real Estate",
+  "description": "Exclusive residential, commercial, agricultural, coastal, and strategic investment land opportunities curated by LUXONN.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
